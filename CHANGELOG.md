@@ -6,6 +6,18 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [1.9.3] - 2026-12-19
+
+- Merge pull request #45 from stanleygomes/fix/npm-audit
+- fix(deps): corrige vulnerabilidades do npm audit
+- chore: exclude CHANGELOG.md from prettier
+- ci: disable vercel git deployments
+- style(editor): add braces to single-line ifs
+- Merge pull request #39 from stanleygomes/ci/pin-ubuntu-runner
+- Merge pull request #38 from stanleygomes/release/v1.9.2
+- ci: pin runners to ubuntu-26.04
+
+
 ## [1.9.2] - 2026-10-19
 
 - Merge pull request #37 from stanleygomes/test/unit-and-e2e-coverage
